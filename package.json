@@ -1,0 +1,15 @@
+{
+  "name": "hvac-ai-lead-alerts",
+  "version": "1.0.0",
+  "description": "Demo: Google Form -> Claude AI classification -> tagged Slack alert for a fictional Toronto HVAC company",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
